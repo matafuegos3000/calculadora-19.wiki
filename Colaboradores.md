@@ -4,4 +4,4 @@
 
 - Chavez, Lisandro Gabriel ([matafuegos3000](https://github.com/matafuegos3000)): Implementación del módulo de multiplicación y división.
 
-- Pereyra Ripellino, Tomas Alejo ([matafuegos3000](https://github.com/matafuegos3000)): Mejoras en la interfaz de línea de comandos y manejo de errores.
+- Castañares, Leonardo Davis ([matafuegos3000](https://github.com/matafuegos3000)): Mejoras en la interfaz de línea de comandos y manejo de errores.
