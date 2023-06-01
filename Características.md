@@ -1,0 +1,4 @@
+  -  Admite las operaciones matemáticas fundamentales: suma, resta, multiplicación y división.
+ -   Interfaz de línea de comandos (CLI) para un uso fácil y rápido.
+ -   Compatibilidad con números enteros y decimales.
+  -  Posibilidad de guardar y cargar resultados anteriores.
