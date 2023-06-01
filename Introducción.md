@@ -1,0 +1,1 @@
+Calculadora-19 es una calculadora básica desarrollada en Python que te permite realizar operaciones matemáticas simples de manera rápida y sencilla. Esta calculadora es perfecta para tareas cotidianas y brinda una interfaz amigable para realizar cálculos básicos.
